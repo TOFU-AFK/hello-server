@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "hello-server",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "6406f0b4-86b0-4cb5-915c-417e8782745d",
+			"database_name": "hello-server-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
